@@ -1,0 +1,584 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    text-decoration: none;
+    list-style-type: none;
+    box-sizing: border-box;
+}
+@font-face {
+    font-family: font1;
+    src: url(./font/static/Inter_18pt-Light.ttf);
+}
+@font-face {
+    font-family: roboto;
+    src: url(./Schibsted_Grotesk/static/SchibstedGrotesk-Black.ttf);
+}
+@font-face {
+    font-family: inter;
+    src: url(./font/static/Inter_18pt-ExtraBold.ttf);
+}
+@font-face {
+    font-family: roboto1;
+    src: url(./Schibsted_Grotesk/static/SchibstedGrotesk-Medium.ttf);
+}
+header{
+    background-color: rgb(27, 73, 172);
+}
+.links2{
+    display: flex;   
+    align-items: center;
+    font-size: 15px;
+    gap: 30px;
+    font-style: bold;
+    font-family: roboto
+}
+.links{
+    display: flex;   
+    align-items: center;
+    font-size: 15px;
+    gap: 30px;
+    font-style: bold;
+    font-family: roboto;
+}
+.logo{
+    width: 50px;
+    height: 50px; 
+    margin-right: 15px;
+    margin-bottom: 10px;
+    background-color: rgb(27, 73, 172);
+}
+a{
+    color: white;
+}
+.icons{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.search{
+    width: 30px;
+    display: flex;
+    margin-right: 250px;
+}
+.facebook{
+    width: 8px;
+}
+.tweeter{
+    width: 20px;
+}
+.youtube{
+    width: 20px;
+}
+.wifi{
+    width: 20px;
+    margin-right: 70px;
+}
+.logo2{
+    width: 70px;
+    height: 60px;
+    position: fixed;
+    z-index: 2;
+    background-color: rgb(27, 73, 172) ;
+}
+.logo1{
+    width: 50px;
+    height: 50px;
+    margin-left: 6px;
+}
+h1{
+    font-size: 155px;
+    color: rgb(0, 24, 68);
+    font-style: bold;
+}
+.tittle{
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    font-family: roboto;
+}
+.line{
+    margin-top: 22px;
+    width: 25px;
+    height: 125px;
+}
+h3{
+
+    color: rgb(0, 24, 68);
+    font-size: 25px;
+}
+.logo2{
+    width: 70px;
+    height: 60px;
+    position: fixed;
+    background-color: rgb(27, 73, 172) ;
+}
+.logo1{
+    width: 50px;
+    height: 50px;
+    margin-left: 6px;
+}
+.fixed{
+    width: 70px;
+    height: 780px;
+    z-index: 1;
+    
+}
+.news{
+    position: relative;
+    margin-top: -20px;
+    background-color: rgb(25, 73, 177);
+    height: 50px;
+    width: 88%;
+    color: white;
+    margin-left: 75px;
+    z-index: 2;
+}
+main{
+    font-family: roboto;
+    display: flex;
+}
+.news1{
+    margin-left: 50px;
+    color: white;
+    font-size: 25px;
+    padding-top: 10px;
+}
+.man{
+    position: relative;
+    height: 382px;
+    /* width: 1750px; */
+    z-index: 1;
+}
+.man1{
+    width:96% ;
+    height: 100%;
+    z-index: 1;
+}
+.fixed1{
+    color: rgb(25, 73, 177);
+    transform: rotate(-90deg);
+    font-size: 20px;
+    z-index: 2;
+    position: fixed;
+    padding-bottom: 50px;
+    margin-top: 750px;
+}
+.content{
+    display: flex;
+    justify-content: center;
+    margin-top: 150px;
+    gap: 100px;
+}
+.content1{
+    display: flex;
+    flex-direction: column;
+}
+.content2{
+    display: flex;
+}
+.content3{
+    display: flex;
+    
+}
+.line1{
+    width: 1px;
+    height: 55px;
+    background-color: rgb(199, 199, 199);
+}
+.title1{
+    font-size: 30px;
+    color: rgb(37, 84, 184);
+    display: flex;
+}
+.names1{
+    display: flex;
+    flex-direction: column;;
+}
+.name1{
+    display: flex;
+    gap: 10px;
+}
+#Firstname{
+    width: 265px;
+    height: 40px;
+}
+#lastname{
+    width: 265px;
+    height: 40px;    
+}
+#email{
+    width: 540px;
+    height: 38px;
+}
+#phone{
+    width: 540px;
+    height: 40px;
+}
+#message{
+    width: 540px;
+    height: 90px;
+}
+.btn{
+    margin-top: 10px;
+    width: 540px;
+    height: 36px;
+    background-color: rgb(37, 84, 184);
+    color: white;
+    font-size:17px;
+    border: 0px;
+    font-style: bold ;
+}
+input{
+    border-radius: 0px;
+    border: 1px solid rgb(189, 189, 189);
+}
+.form{
+    font-family: font1;
+    font-size: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.button1{
+    width: 160px;
+    height: 40px;
+    color: white;
+    background-color: rgb(27, 82, 201);
+    border: 2px solid rgb(27, 82, 201);
+    font-size: 15px;
+    font-family: inter;
+    margin-left: 70px;
+}
+footer{
+    height: 400px;
+    width: 100%;
+    background-color: rgb(15, 40, 73);
+    font-family: roboto;
+}
+h2{
+    color: white;
+    margin-bottom: 15px;
+}
+.links1{
+    display: flex;
+    flex-direction: column;
+    font-size: 20px;
+    margin-left: 100px;   
+}
+#email1{
+    display: block;
+    border: 0px;
+    border-bottom: 1px solid white;
+    background-color:  rgb(15, 40, 73);
+    margin-top: 50px;
+    width: 550px;
+    margin-bottom: 20px;
+}
+.footer{
+    margin-top: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 70px;
+
+}
+.subscribe{
+    display: flex;
+    flex-direction: column;
+}
+.lable1{
+    color: white;
+    font-size: 20px;
+}
+.link1{
+    margin: 10px;
+}
+.checkbox1{
+    font-size: 18px;
+    color: rgb(185, 185, 185);
+    font-family:Arial, Helvetica, sans-serif;
+}
+.Subscribe{
+    margin-right: 100px;
+}
+.checkbox2{
+    border: 1px solid white;
+    background: transparent;
+}
+.conteiner{
+    width: 100%;
+}
+.content2{
+    margin-bottom: 80px;
+}
+h4{
+    margin-bottom: 20px;
+    font-size: 18px
+}
+.content4{
+    margin-right: 35px;
+    margin-left: 35px;
+}
+.text1{
+    font-family: font1;
+    font-size: 13px;
+}
+.content5{
+    margin-left: -1px;
+}
+.main2{
+    width: 100%;
+}
+.burgermenu{
+    display: none;
+}
+.text9{
+    display: none;
+}
+.search1{
+    display: none;
+}
+.header2{
+    display: flex;
+    justify-content: space-between;
+}
+.conteiner{
+    margin-left: 70px;
+}
+
+
+
+
+
+
+
+@media(max-width:1000px){
+        .burgermenu{
+        display: flex;
+        width: 30px;
+        height: 30px;
+        margin-right: 15px;
+        margin-top: 15px;
+    }
+    header{
+        justify-content: space-between;
+    }
+    .search{
+        margin: 0px;
+    } 
+    .link9{
+        display: none;
+    } 
+    .content{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    h1{
+        font-size: 120px;
+    }
+}
+@media(max-width:600px){
+    .search1{
+        display: block;
+        width: 40px;
+        margin-left: 5px;
+    }
+    .search2{
+        display: none;
+    }
+    h1{
+        margin-top: 50px;
+    }
+    .tittle{
+        margin-top: 0px;
+    }
+    .name1{
+        display: flex;
+        flex-direction: column;
+    }
+    #Firstname{
+        width: 400px;
+    }
+    #lastname{
+        width: 400px;
+    }
+    #email{
+        width: 400px;
+    }
+    #phone{
+        width: 400px;
+    }
+    #message{
+        width: 400px;
+    }
+    .content2{
+        display: flex;
+        flex-direction: column;
+        margin: 0px;
+    }
+    .content4{
+        margin: 0px;
+        display: flex;
+        justify-content: center;
+    }
+    .content3{
+        display: flex;
+        justify-content: center;
+    }
+    .line1{
+        display: none;
+    }
+    #email1{
+        width: 450px;
+    }
+    .btn{
+        width: 400px;
+    }
+    .text1{
+        margin-top: 4px;
+    }
+}
+@media(max-width:900px){
+    .links1{
+        display: none;
+    }
+    .man{
+        height: 340px;
+    }
+}
+@media(max-width:800px){
+    .logo2{
+        display: none;
+    }
+    .fixed1{
+        display: none;
+    }
+
+
+    h1{
+        font-size: 100px;
+    }
+    .man{
+        height: 300px;
+    }    
+    .news{
+        width: 100%;
+        margin-left: 0px;
+    }
+}
+@media(max-width:650px){
+    .tittle{
+        display: flex;
+        flex-direction: column;
+        align-items: start;
+        margin-left: 30px;
+    }    
+    .line{
+        display: none;
+    }    
+    .text9{
+        display: flex;
+    }
+    .text10{
+        display: none;
+    }    
+    .man{
+        height: 250px;
+    }
+
+}
+@media(max-width:700px){
+    .conteiner{
+        margin-left: 0px;
+    }
+    .news{
+        margin-top: -50px;
+    }
+    .button1{
+        display: block;
+        width: 350px;
+        margin-top: 20px;
+    }
+    .Subscribe{
+        margin-left: 100px;
+    }
+        h1{
+        font-size: 100px;
+    }
+    .text9{
+        font-size: 30px;
+    }
+}
+@media(max-width:550px){
+    h1{
+        font-size: 80px;
+    }
+}
+@media(max-width:500px){
+    .form{
+        display: flex;
+        justify-content: start;
+    }
+    .content3,.content4{
+        display: flex;
+        justify-content: start;
+    }
+    .content{
+        margin-top: 40px;
+        gap: 40px;
+    }
+    .title1{
+        margin-left: -150px;
+    }
+    #email1{
+        width: 350px;
+    }
+    .button1{
+        margin-left: 0px;
+    }
+    .news{
+        margin-top: -80px;
+        height: 60px;
+    }
+    
+}
+@media(max-width:450px){
+    h1{
+        font-size: 70px;
+    }
+    .text9{
+        font-size: 25px;
+        margin-left: 10px;
+    }
+    #Firstname{
+        width: 300px;
+    }
+    #lastname{
+        width: 300px;
+    }
+    #email{
+        width: 300px;
+    }
+    #phone{
+        width: 300px;
+    }
+    #message{
+        width: 300px;
+    }
+    .btn{
+        width: 300px;
+    }
+    .content1{
+        margin-left: -80px;
+    }
+}
+@media(max-width:400px){
+    .content1{
+        margin-left: 0px;
+    } 
+    .title1{margin-left: 0px;}  
+    h1{
+        font-size: 60px;
+    } 
+}

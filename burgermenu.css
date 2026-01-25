@@ -1,0 +1,26 @@
+@font-face {
+    font-family: font1;
+    src: url(./font/static/Inter_18pt-Light.ttf);
+}
+body{
+    background-color: rgb(41, 77, 175);
+    display: flex;
+    justify-content: space-between;
+}
+a{
+    color: white;
+    font-size: 30px;
+    text-decoration: none;
+    margin: 20px;
+    font-family: font1;
+}
+.links{
+    display: flex;
+    flex-direction: column;
+    gap: 70px;
+}
+.cross{
+    width: 70px;
+    height: 70px;
+    margin: 30px;
+}

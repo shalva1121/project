@@ -1,0 +1,71 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    text-decoration: none;
+    list-style-type: none;
+    box-sizing: border-box;
+
+}
+@font-face {
+    font-family: roboto;
+    src: url(./Schibsted_Grotesk/static/SchibstedGrotesk-Black.ttf);
+}
+@font-face {
+    font-family: inter;
+    src: url(./font/static/Inter_18pt-ExtraBold.ttf);
+}
+@font-face {
+    font-family: roboto1;
+    src: url(./Schibsted_Grotesk/static/SchibstedGrotesk-Medium.ttf);
+}
+@font-face {
+    font-family: font1;
+    src: url(./font/static/Inter_18pt-Light.ttf);
+}
+.search{
+    width: 1236px;
+    height: 46px;
+    border: 1px solid black;
+    display: flex;
+    margin-top: 30px;
+    align-items: center;
+    font-family: font1;
+    font-size: 15px;
+}
+.search1{
+    width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    margin-left: 10px;
+}
+.search2{
+    display: flex;
+    justify-content: center;
+}
+.close{
+    display: flex;
+    align-items: center;
+    font-size: 18px;
+    font-family: font1;
+    color: black;
+    margin-top: 30px;
+}
+p{
+    margin-left: 10px;
+}
+@media (max-height:930px) {
+    .fixed1{
+        margin-top: 650px;
+    }
+}
+@media (max-height:820px) {
+    .fixed1{
+        margin-top: 550px;
+    }
+}
+@media (max-height:720px) {
+    .fixed1{
+        margin-top: 450px;
+    }
+}

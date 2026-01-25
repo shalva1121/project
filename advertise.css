@@ -1,0 +1,490 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    text-decoration: none;
+    list-style-type: none;
+    box-sizing: border-box;
+}
+@font-face {
+    font-family: font1;
+    src: url(./Schibsted_Grotesk/static/SchibstedGrotesk-ExtraBold.ttf);
+}
+@font-face {
+    font-family: roboto;
+    src: url(./Schibsted_Grotesk/static/SchibstedGrotesk-Black.ttf);
+}
+@font-face {
+    font-family: inter;
+    src: url(./font/static/Inter_18pt-ExtraBold.ttf);
+}
+@font-face {
+    font-family: roboto1;
+    src: url(./Schibsted_Grotesk/static/SchibstedGrotesk-Medium.ttf);
+}
+header{
+    background-color: rgb(27, 73, 172);
+}
+.links2{
+    display: flex;   
+    align-items: center;
+    font-size: 15px;
+    gap: 30px;
+    font-style: bold;
+    font-family: roboto
+}
+.links{
+    display: flex;   
+    align-items: center;
+    font-size: 15px;
+    gap: 30px;
+    font-style: bold;
+    font-family: roboto;
+}
+.logo{
+    width: 50px;
+    height: 50px; 
+    margin-right: 15px;
+    margin-bottom: 10px;
+    background-color: rgb(27, 73, 172);
+}
+a{
+    color: white;
+}
+.icons{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.search{
+    width: 30px;
+    display: flex;
+    margin-right: 250px;
+}
+.facebook{
+    width: 8px;
+}
+.tweeter{
+    width: 20px;
+}
+.youtube{
+    width: 20px;
+}
+.wifi{
+    width: 20px;
+    margin-right: 70px;
+}
+.logo2{
+    width: 70px;
+    height: 60px;
+    position: fixed;
+    background-color: rgb(27, 73, 172) ;
+}
+.logo1{
+    width: 50px;
+    height: 50px;
+    margin-left: 6px;
+}
+h1{
+    font-size: 155px;
+    color: rgb(0, 24, 68);
+    font-style: bold;
+}
+.tittle{
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    font-family: roboto;
+}
+.line{
+    margin-top: 22px;
+    width: 25px;
+    height: 125px;
+}
+h3{
+
+    color: rgb(0, 24, 68);
+    font-size: 25px;
+}
+.logo2{
+    width: 70px;
+    height: 60px;
+    position: fixed;
+    background-color: rgb(27, 73, 172) ;
+}
+.logo1{
+    width: 50px;
+    height: 50px;
+    margin-left: 6px;
+}
+.fixed{
+    width: 70px;
+    height: 780px;
+    z-index: 1;
+    
+}
+.news{
+    position: relative;
+    margin-top: -20px;
+    background-color: rgb(25, 73, 177);
+    height: 50px;
+    width: 88%;
+    color: white;
+    margin-left: 75px;
+    z-index: 2;
+}
+main{
+    font-family: roboto;
+    display: flex;
+}
+.news1{
+    margin-left: 50px;
+    color: white;
+    font-size: 25px;
+    padding-top: 10px;
+}
+.man{
+    position: relative;
+    height: 382px;
+    /* width: 1750px; */
+    z-index: 1;
+}
+.man1{
+    width:96% ;
+    height: 100%;
+    z-index: 1;
+}
+.fixed1{
+    color: rgb(25, 73, 177);
+    transform: rotate(-90deg);
+    font-size: 20px;
+    z-index: 2;
+    position: fixed;
+    padding-bottom: 50px;
+    margin-top: 750px;
+}
+.title12{
+    color: rgb(53, 95, 185);
+    font-size: 32px;
+    margin-top: 140px;
+    margin-right: 40px;
+}
+.content1{
+    display: flex;
+    justify-content: center;
+
+}
+.paragragh{
+    margin-bottom: 30px;
+    margin-top: 120px;
+    margin-left: 100px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 14px;
+}
+.paragragh1{
+    margin-left: 100px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 14px;
+}
+h4{
+    color: rgb(33, 75, 165);
+    font-size: 18px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+.heading{
+    font-size: 30px;
+    color: rgb(43, 98, 216) ;
+    margin-top: 200px;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 50px;
+    margin-right: 850px;
+}
+button{
+    width: 160px;
+    height: 40px;
+    color: white;
+    background-color: rgb(27, 82, 201);
+    border: 2px solid rgb(27, 82, 201);
+    font-size: 15px;
+    font-family: inter;
+    margin-left: 70px;
+}
+footer{
+    height: 400px;
+    width: 100%;
+    background-color: rgb(15, 40, 73);
+    font-family: roboto;
+}
+h2{
+    color: white;
+    margin-bottom: 15px;
+}
+.links1{
+    display: flex;
+    flex-direction: column;
+    font-size: 20px;
+    margin-left: 100px;   
+}
+#email1{
+    display: block;
+    border: 0px;
+    border-bottom: 1px solid white;
+    background-color:  rgb(15, 40, 73);
+    margin-top: 50px;
+    width: 550px;
+    margin-bottom: 20px;
+}
+.footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 70px;
+
+}
+.subscribe{
+    display: flex;
+    flex-direction: column;
+}
+label{
+    color: white;
+    font-size: 20px;
+}
+.link1{
+    margin: 10px;
+}
+.checkbox1{
+    font-size: 18px;
+    color: rgb(185, 185, 185);
+    font-family:Arial, Helvetica, sans-serif;
+}
+.Subscribe{
+    margin-right: 100px;
+}
+.checkbox2{
+    border: 1px solid white;
+    background: transparent;
+}
+.conteiner{
+    width: 100%;
+}
+.linko{
+    color:rgb(27, 82, 201);
+    font-size: 17px;
+}
+.title13{
+    color: black;
+    font-size: 18px;
+}
+.thing{
+    display: flex;
+    flex-direction: column;
+    font-family: font1;
+    margin-bottom: 100px;
+    margin-top: 50px;
+    margin-left: 100px;
+}
+.main2{
+    width: 100%;
+
+}
+.burgermenu{
+    display: none;
+}
+.text9{
+    display: none;
+}
+.search1{
+    display: none;
+}
+.header2{
+    display: flex;
+    justify-content: space-between;
+    
+}
+.h3{
+    display: none;
+}
+.conteiner{
+    margin-left: 80px;   
+}
+
+
+
+
+
+
+
+
+
+
+
+@media(max-width:1000px){
+    .burgermenu{
+        display: flex;
+        width: 30px;
+        height: 30px;
+        margin-right: 15px;
+        margin-top: 15px;
+    }
+    header{
+        justify-content: space-between;
+    }
+    .search{
+        margin: 0px;
+    } 
+    .link9{
+        display: none;
+    } 
+    h1{
+        font-size: 120px;
+    }
+    .content1{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .title12{
+        margin: 0PX;
+        margin-top: 80px;
+
+    }
+    .paragragh,.paragragh1,.thing{
+        margin: 0px;
+        margin-top: 60px;
+    }
+    .thing{
+        margin-bottom: 70px;
+    }
+}
+@media(max-width:600px){
+        .search1{
+        display: block;
+        width: 40px;
+        margin-left: 5px;
+    }
+    .search2{
+        display: none;
+    }
+    h1{
+        margin-top: 50px;
+    }
+    .logo2{
+        display: none;
+    }
+    .fixed1{
+        display: none;
+    }
+    .man1{
+        width: 100%;
+    }
+    .news{
+        width: 100%;
+    }
+    .conteiner{
+        margin-left: 0px;
+    }
+    #email1{
+        width: 450px;
+    }
+    .button1{
+        width: 300px;
+        margin-top: 10px;
+    }
+    .man{
+        height: 280px;
+    }
+}
+@media(max-width:900px){
+    h1{
+        font-size: 100px;
+    }
+    .text10{
+        font-size: 20;
+    }
+    .links1{
+        display: none;
+    }
+}
+@media(max-width:720px){
+    .line{
+        display: none;
+    }
+    .text10{
+        display: none;
+    }
+    .text9{
+        display: block;
+        margin-left: 10px;
+        font-size: 30px;
+    }
+    .tittle{
+        display: flex;
+        flex-direction: column;
+        align-items: start;
+        margin-left: 10px;
+    }
+    .man{
+        height: 320px;
+    }
+}
+@media(max-width:700px){
+    .Subscribe{
+        margin-left: 100px;
+    }
+}
+@media(max-width:670px){
+    h1{
+        font-size: 90px;
+    }
+    .news{
+        margin-left: 0px;
+    }
+}
+@media(max-width:500px){
+    #email1{
+        width: 350px;
+    }
+    .button1{
+        margin-left: 0px;
+    }
+    h1{
+        font-size: 75px;
+    }
+    .text{
+        margin-left: 20px;
+        margin-right: 50px;
+    }
+    .man{
+        height: 220px;
+    }
+}
+@media(max-width:400px){
+    h1{
+        font-size: 68px;
+    }
+    .text9{
+        font-size: 25px;
+    }
+    .man{
+        height: 200px;
+    }
+    #email1{
+        width: 300px;
+    }
+}
+@media (max-height:930px) {
+    .fixed1{
+        margin-top: 650px;
+    }
+}
+@media (max-height:820px) {
+    .fixed1{
+        margin-top: 550px;
+    }
+}
+@media (max-height:720px) {
+    .fixed1{
+        margin-top: 450px;
+    }
+}
